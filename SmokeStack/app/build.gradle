@@ -10,8 +10,8 @@ android {
 	buildConfigField "long", "BUILD_TIME", System.currentTimeMillis() + "L"
         minSdkVersion 25
         targetSdkVersion 28
-        versionCode 20240101
-        versionName "2024.01.01"
+        versionCode 20261208
+        versionName "2026.12.08"
     }
     buildTypes {
         android.applicationVariants.all { variant ->

@@ -1,5 +1,6 @@
 Important Files
 
 Documentation/ReleaseNotes.html
+SmokeStack/app/build.gradle
 SmokeStack/app/src/main/java/org/purple/smokestack/About.java
 fastlane/metadata/android/en-US/changelogs
