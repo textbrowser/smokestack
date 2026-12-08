@@ -56,7 +56,7 @@ public class About
 		simpleDateFormat.setTimeZone(TimeZone.getTimeZone("UTC"));
 		s_about = "Bouncy Castle Version " +
 		    new BouncyCastleProvider().getVersion() +
-		    "\nSmokeStack Version 2024.01.01 Mercury " +
+		    "\nSmokeStack Version 2026.12.08 Mercury " +
 		    (BuildConfig.DEBUG ? "(Debug) " : "(Release)") +
 		    "\nBuild Date " +
 		    simpleDateFormat.format(new Date(BuildConfig.BUILD_TIME)) +
@@ -66,7 +66,7 @@ public class About
 	catch(Exception exception)
 	{
 	    if(s_about.isEmpty())
-		s_about = "SmokeStack Version 2024.01.01 Mercury";
+		s_about = "SmokeStack Version 2026.12.08 Mercury";
 	}
 
 	return s_about;
